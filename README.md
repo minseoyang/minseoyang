@@ -2,11 +2,17 @@
 
 **AI Model Development & Research**
 
-AI 모델을 개발하고, 실험과 검증을 통해 연구 아이디어를 구현합니다.
+[Website · Research & publications](https://minseoyang.github.io/) · [Email](mailto:msyang@sju.ac.kr)
 
-## 📰 News
+## 💻 Code & Experiments
 
-- **Task-Aware Agentic Workflows for Privacy-Sensitive Cohort Study Automation** — Accepted to **AAAI Workshop W3PHIAI-27**.
+| Project | Implementation | Run & Reproduce |
+| :--- | :--- | :--- |
+| **Cohort Study Automation** | [Demo source](https://github.com/minseoyang/pravastatin-cohort-demo)<br>Static viewer for saved study outputs | [Live demo](https://minseoyang.github.io/pravastatin-cohort-demo/#/intro) |
+| **LCvT** | [Model](https://github.com/minseoyang/lcvt/blob/main/lcvt/model.py) · [Patch selection](https://github.com/minseoyang/lcvt/blob/main/lcvt/patches.py) | [Quick start](https://github.com/minseoyang/lcvt#quick-start) · [Data](https://github.com/minseoyang/lcvt/blob/main/docs/DATA.md) · [Train / evaluate / infer](https://github.com/minseoyang/lcvt#data-and-training) · [Reproducibility](https://github.com/minseoyang/lcvt/blob/main/docs/REPRODUCIBILITY.md) |
+| **MINDI** | [AI modules](https://github.com/minseoyang/mindi-ai) · [Pipeline](https://github.com/minseoyang/mindi-ai/blob/main/docs/assets/mindi-ai-pipeline.svg) | [Setup & reproduction notes](https://github.com/minseoyang/mindi-ai/blob/main/docs/REPRODUCIBILITY.md)<br>Archived experiments |
+
+Other work: **MAD** · **FocuStudy**.
 
 ## 🛠 Stack
 
@@ -24,13 +30,3 @@ AI 모델을 개발하고, 실험과 검증을 통해 연구 아이디어를 구
 ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-7C3AED?style=for-the-badge)
 ![Healthcare AI](https://img.shields.io/badge/Healthcare%20AI-0891B2?style=for-the-badge)
 ![Vision & Multimodal AI Frameworks](https://img.shields.io/badge/Vision%20%26%20Multimodal%20AI%20Frameworks-64748B?style=for-the-badge)
-
-## 📂 Projects
-
-| Period | Project | Summary | Links |
-| :--- | :--- | :--- | :--- |
-| — | **Cohort Study Automation** | LLM-based cohort study automation · Patent<br>**Paper:** *Task-Aware Agentic Workflows for Privacy-Sensitive Cohort Study Automation* | [Demo](https://minseoyang.github.io/pravastatin-cohort-demo/#/intro) |
-| — | **MAD** | Multi-Agent Debate research and development | Details coming soon |
-| 2025.10 · Published | **LCvT** | LoD-aware image classification for digital twins<br>**Paper:** *A Novel Convolutional Vision Transformer Network for Effective Level-of-Detail Awareness in Digital Twins* | [Code](https://github.com/minseoyang/lcvt) · [Paper](https://doi.org/10.3390/electronics14193942) |
-| 2025.03–2025.08 | **MINDI** | Conversational AI for dementia assessment and cognitive care | [AI Code](https://github.com/minseoyang/mindi-ai) |
-| 2023.09–2023.11 | **FocuStudy** | A web app that tracks study focus time to support motivation | — |
