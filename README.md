@@ -21,6 +21,8 @@ AI 모델을 개발하고, 실험과 검증을 통해 연구 아이디어를 구
 
 ![Digital Twin](https://img.shields.io/badge/Digital%20Twin-0F766E?style=for-the-badge)
 ![LLM](https://img.shields.io/badge/LLM-4F46E5?style=for-the-badge)
+![LLM Agents](https://img.shields.io/badge/LLM%20Agents-7C3AED?style=for-the-badge)
+![Healthcare AI](https://img.shields.io/badge/Healthcare%20AI-0891B2?style=for-the-badge)
 ![Vision & Multimodal AI Frameworks](https://img.shields.io/badge/Vision%20%26%20Multimodal%20AI%20Frameworks-64748B?style=for-the-badge)
 
 ## 📂 Projects
